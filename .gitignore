@@ -1,0 +1,22 @@
+# Add to .gitignore
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.env.local
+.venv
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.db
+*.sqlite3
+node_modules/

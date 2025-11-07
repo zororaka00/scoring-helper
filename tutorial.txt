@@ -1,0 +1,11 @@
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Generate Prisma client
+prisma generate
+
+# 3. Push schema ke database
+prisma db push
+
+# 4. Run the script
+python similarity_scoring.py

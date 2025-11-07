@@ -1,0 +1,26 @@
+// This is your Prisma schema file
+// Learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider             = "prisma-client-py"
+  previewFeatures      = ["postgresqlExtensions"]
+  interface            = "asyncio"
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [vector]
+}
+
+model Tweet {
+  id         Int      @id @default(autoincrement())
+  tweet_id   Int      @unique
+  tweet_text String
+  embedding  Unsupported("vector(768)")?
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  @@index([tweet_id])
+  @@map("tweets")
+}

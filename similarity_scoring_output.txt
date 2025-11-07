@@ -1,0 +1,93 @@
+TWEET SIMILARITY SCORING WITH GEMINI EMBEDDINGS
+================================================================================
+================================================================================
+TWEET SIMILARITY SCORING WITH GEMINI EMBEDDINGS
+================================================================================
+
+[Step 1] Loading tweets from JSON file...
+✓ Loaded 5 tweets
+
+[Step 2] Generating embeddings and inserting into database...
+Processing tweet 1001: Just finished an amazing workout session at the gy...
+✓ Inserted tweet 1001 with embedding
+Processing tweet 1002: The new AI technology is revolutionizing how we wo...
+✓ Inserted tweet 1002 with embedding
+Processing tweet 1003: Had the best pizza tonight at that new Italian res...
+✓ Inserted tweet 1003 with embedding
+Processing tweet 1004: Machine learning and artificial intelligence are t...
+✓ Inserted tweet 1004 with embedding
+Processing tweet 1005: Started my morning with a 5K run. There's nothing ...
+✓ Inserted tweet 1005 with embedding
+
+✓ Successfully inserted 5 tweets with embeddings
+
+[Step 3] Performing similarity searches...
+
+Searching for tweets similar to: 'I love exercising and staying healthy'
+
+================================================================================
+TOP 3 SIMILAR TWEETS
+================================================================================
+Query: I love exercising and staying healthy
+
+Rank 1:
+  Tweet ID: 1005
+  Similarity Score: 0.8326
+  Tweet Text: Started my morning with a 5K run. There's nothing like fresh air and exercise to boost your mood! #running #fitness #health
+--------------------------------------------------------------------------------
+Rank 2:
+  Tweet ID: 1001
+  Similarity Score: 0.8033
+  Tweet Text: Just finished an amazing workout session at the gym! Feeling energized and ready to tackle the day. #fitness #motivation
+--------------------------------------------------------------------------------
+Rank 3:
+  Tweet ID: 1002
+  Similarity Score: 0.7091
+  Tweet Text: The new AI technology is revolutionizing how we work and live. Excited to see what the future holds! #AI #technology #innovation
+--------------------------------------------------------------------------------
+
+Searching for tweets similar to: 'Artificial intelligence is changing the world'
+
+================================================================================
+TOP 3 SIMILAR TWEETS
+================================================================================
+Query: Artificial intelligence is changing the world
+
+Rank 1:
+  Tweet ID: 1004
+  Similarity Score: 0.8928
+  Tweet Text: Machine learning and artificial intelligence are transforming industries across the globe. The possibilities are endless! #MachineLearning #AI
+--------------------------------------------------------------------------------
+Rank 2:
+  Tweet ID: 1002
+  Similarity Score: 0.8825
+  Tweet Text: The new AI technology is revolutionizing how we work and live. Excited to see what the future holds! #AI #technology #innovation
+--------------------------------------------------------------------------------
+Rank 3:
+  Tweet ID: 1005
+  Similarity Score: 0.6789
+  Tweet Text: Started my morning with a 5K run. There's nothing like fresh air and exercise to boost your mood! #running #fitness #health
+--------------------------------------------------------------------------------
+
+Searching for tweets similar to: 'Great restaurant with delicious food'
+
+================================================================================
+TOP 3 SIMILAR TWEETS
+================================================================================
+Query: Great restaurant with delicious food
+
+Rank 1:
+  Tweet ID: 1003
+  Similarity Score: 0.8491
+  Tweet Text: Had the best pizza tonight at that new Italian restaurant downtown. Highly recommend their margherita! #foodie #pizza
+--------------------------------------------------------------------------------
+Rank 2:
+  Tweet ID: 1001
+  Similarity Score: 0.7423
+  Tweet Text: Just finished an amazing workout session at the gym! Feeling energized and ready to tackle the day. #fitness #motivation
+--------------------------------------------------------------------------------
+Rank 3:
+  Tweet ID: 1005
+  Similarity Score: 0.7213
+  Tweet Text: Started my morning with a 5K run. There's nothing like fresh air and exercise to boost your mood! #running #fitness #health
+--------------------------------------------------------------------------------

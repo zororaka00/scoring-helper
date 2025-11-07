@@ -1,0 +1,34 @@
+SENTIMENT ANALYSIS USING SENTIMENT HELPER CLASS
+======================================================================
+
+Text: Makanannya mantap tapi pelayannya kampret sekali
+Negative Score: 0.333
+Neutral Score:  0.333
+Positive Score: 0.333
+Compound Score: 0.000
+Sentiment: NEUTRAL
+----------------------------------------------------------------------
+
+Text: Saya sangat senang dengan pelayanan yang diberikan!
+Negative Score: 0.000
+Neutral Score:  1.000
+Positive Score: 0.000
+Compound Score: 0.000
+Sentiment: NEUTRAL
+----------------------------------------------------------------------
+
+Text: Produknya biasa saja.
+Negative Score: 0.000
+Neutral Score:  1.000
+Positive Score: 0.000
+Compound Score: 0.000
+Sentiment: NEUTRAL
+----------------------------------------------------------------------
+
+Text: This is terrible. I hate it.
+Negative Score: 0.630
+Neutral Score:  0.370
+Positive Score: 0.000
+Compound Score: -0.778
+Sentiment: NEGATIVE
+----------------------------------------------------------------------
